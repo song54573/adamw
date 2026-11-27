@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AdamW 学习论坛 — 深度学习学习交流</title>
+<meta name="description" content="AdamW 学习论坛：一个专注深度学习的学习交流社区，论文精读、实战项目、一起把模型训明白。">
+<style>
+  :root { --paper: #FAFAF7; --ink: #111111; --accent: #6D28D9; --muted: #6B6B66; --line: #111111; }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { background: var(--paper); color: var(--ink); font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", sans-serif; line-height: 1.6; }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
+  header { display: flex; justify-content: space-between; align-items: center; padding: 28px 0; border-bottom: 3px solid var(--line); }
+  .logo { font-size: 22px; font-weight: 900; letter-spacing: .02em; }
+  .logo span { color: var(--accent); }
+  nav a { color: var(--ink); text-decoration: none; font-size: 15px; font-weight: 700; margin-left: 28px; }
+  nav a:hover { color: var(--accent); }
+  .hero { padding: 84px 0 64px; border-bottom: 3px solid var(--line); }
+  .hero .kicker { font-size: 15px; font-weight: 800; letter-spacing: .28em; color: var(--accent); margin-bottom: 20px; }
+  .hero h1 { font-size: clamp(56px, 10vw, 124px); line-height: .98; font-weight: 900; letter-spacing: -.02em; }
+  .hero h1 em { font-style: normal; color: var(--accent); }
+  .hero p { margin-top: 28px; font-size: 19px; max-width: 640px; color: #33332F; }
+  .hero .meta { margin-top: 36px; display: flex; flex-wrap: wrap; gap: 12px; }
+  .tag { border: 2px solid var(--line); padding: 8px 16px; font-size: 14px; font-weight: 800; }
+  .tag.solid { background: var(--ink); color: var(--paper); }
+  .tag.accent { background: var(--accent); border-color: var(--accent); color: #fff; }
+  section { padding: 64px 0; border-bottom: 1px solid #D8D8D2; }
+  section h2 { font-size: 34px; font-weight: 900; margin-bottom: 8px; }
+  section h2 span { color: var(--accent); }
+  .sub { color: var(--muted); font-size: 16px; margin-bottom: 32px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; }
+  .card { border: 2px solid var(--line); padding: 28px 24px; background: #fff; }
+  .card .num { font-size: 13px; font-weight: 900; color: var(--accent); letter-spacing: .2em; }
+  .card h3 { font-size: 22px; font-weight: 900; margin: 12px 0 8px; }
+  .card p { font-size: 15px; color: #44443F; }
+  .status { background: var(--ink); color: var(--paper); padding: 56px 0; }
+  .status h2 { color: var(--paper); }
+  .status h2 span { color: #A78BFA; }
+  .status p { color: #C9C9C2; max-width: 640px; font-size: 17px; }
+  .status .big { font-size: clamp(40px, 7vw, 72px); font-weight: 900; line-height: 1.05; margin: 24px 0; }
+  .status .big span { color: #A78BFA; }
+  footer { padding: 36px 0 48px; display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; font-size: 14px; color: var(--muted); }
+  footer a { color: var(--ink); font-weight: 700; text-decoration: none; }
+  @media (max-width: 640px) { .hero { padding: 56px 0 44px; } nav a { margin-left: 16px; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="logo">AdamW<span>.</span>学习论坛</div>
+    <nav>
+      <a href="#about">关于</a>
+      <a href="#topics">方向</a>
+      <a href="#status">状态</a>
+    </nav>
+  </header>
+
+  <div class="hero">
+    <div class="kicker">DEEP LEARNING · 学习交流</div>
+    <h1>把模型<br>训<em>明白</em>。</h1>
+    <p>AdamW 学习论坛，一个专注深度学习的学习交流社区。在这里读论文、跑实验、聊优化器，一起把每一个黑盒打开。</p>
+    <div class="meta">
+      <span class="tag solid">深度学习</span>
+      <span class="tag">论文精读</span>
+      <span class="tag">实战项目</span>
+      <span class="tag accent">adamw.hidns.cc</span>
+    </div>
+  </div>
+
+  <section id="about">
+    <h2>关于<span>本站</span></h2>
+    <p class="sub">不是资料堆，是学习的地方。</p>
+    <div class="grid">
+      <div class="card">
+        <div class="num">01 / READ</div>
+        <h3>论文精读</h3>
+        <p>每周一篇经典或前沿论文，从公式到代码实现，读懂为止，不做标题党搬运。</p>
+      </div>
+      <div class="card">
+        <div class="num">02 / BUILD</div>
+        <h3>实战项目</h3>
+        <p>从零复现模型、调参踩坑、训出能跑的结果，过程和代码都公开。</p>
+      </div>
+      <div class="card">
+        <div class="num">03 / TALK</div>
+        <h3>交流讨论</h3>
+        <p>优化器、学习率、数据增强……任何一个细节都值得认真讨论一次。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="topics">
+    <h2>学习<span>方向</span></h2>
+    <p class="sub">先从这几条线开始，慢慢长大。</p>
+    <div class="grid">
+      <div class="card"><div class="num">A</div><h3>基础与优化</h3><p>Adam / AdamW、学习率调度、权重衰减，优化器的每一个超参数都有讲究。</p></div>
+      <div class="card"><div class="num">B</div><h3>视觉模型</h3><p>卷积、ViT、分割与检测，图像任务的模型选型与训练技巧。</p></div>
+      <div class="card"><div class="num">C</div><h3>论文与复现</h3><p>读论文、复现论文、写复现笔记，输出是最好的输入。</p></div>
+    </div>
+  </section>
+
+  <div class="status" id="status">
+    <div class="wrap" style="padding:0">
+      <h2>论坛<span>搭建中</span></h2>
+      <div class="big">站点已上线，<br>内容<span>正在生长</span>。</div>
+      <p>当前页面为论坛的落地点，讨论区与学习专栏正在搭建。域名已绑定本站并启用 HTTPS，欢迎收藏，过段时间再来看。</p>
+    </div>
+  </div>
+
+  <footer>
+    <div>© <span id="year">2026</span> AdamW 学习论坛 · adamw.hidns.cc</div>
+    <div>深度学习学习交流 · <a href="https://github.com/song54573/adamw">GitHub</a></div>
+  </footer>
+</div>
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
